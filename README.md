@@ -221,6 +221,8 @@ Audio demo: [Play the survey audio](https://raw.githubusercontent.com/yubol-bobo
 
 #### Conversational Engagement in General (Mixed)
 
+- Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions [[arXiv](https://arxiv.org/abs/2612.49042)] [[GitHub](https://github.com/ZihanChen1995/asking-or-confirming)]
+                  ![](https://img.shields.io/badge/Other-yellow)
 - Don't Forget Your ABC's: Evaluating the State-of-the-Art in Chat-Oriented Dialogue Systems [[ACL 2023](http://arxiv.org/abs/2212.09180)]
 - BotChat: Evaluating LLMs' Capabilities of Having Multi-Turn Dialogues [[Findings of NAACL 2024](https://doi.org/10.18653/v1/2024.findings-naacl.201)]
 - MultiChallenge: A Realistic Multi-Turn Conversation Evaluation Benchmark Challenging to Frontier LLMs [[Findings of ACL 2025](http://arxiv.org/abs/2501.17399)]
