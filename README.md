@@ -1,6 +1,6 @@
 # Awesome-Multi-Turn-LLMs
 
-![](https://img.shields.io/badge/PaperNumber-416-brightgreen)
+![](https://img.shields.io/badge/PaperNumber-417-brightgreen)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![TMLR](https://img.shields.io/badge/TMLR-2026-b31b1b.svg)](https://openreview.net/forum?id=UYNQXPevpF)
@@ -116,6 +116,8 @@ Audio demo: [Play the survey audio](https://raw.githubusercontent.com/yubol-bobo
 - LLMs Get Lost in Multi-Turn Conversation [[arXiv](https://arxiv.org/abs/2505.06120)]
                   ![](https://img.shields.io/badge/Benchmark-red)
 - Intent Mismatch Causes LLMs to Get Lost in Multi-Turn Conversation [[arXiv](https://arxiv.org/abs/2602.07338)]
+- MAIGO: Mitigating Lost-in-Conversation with History-Cleaned On-Policy Self-Distillation [[EMNLP 2026](https://aclanthology.org/2026.emnlp-main.962/)] [[GitHub](https://github.com/Chihaya-Anon-chan/MAIGO)]
+                  ![](https://img.shields.io/badge/Other-yellow)
 - Measuring Sycophancy of Language Models in Multi-turn Dialogues [[Findings of EMNLP 2025](https://aclanthology.org/2025.findings-emnlp.121/)]
                   ![](https://img.shields.io/badge/Benchmark-red)
 - ClarifyMT-Bench: Benchmarking and Improving Multi-Turn Clarification for Conversational Large Language Models [[arXiv](https://arxiv.org/abs/2512.21120)]
